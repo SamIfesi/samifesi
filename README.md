@@ -70,9 +70,8 @@ Full-stack developer with a backend-first mindset. I build secure, performant we
 
 | Project                                  | What it does                                                       | Stack                             | Link                |
 | ---------------------------------------- | ------------------------------------------------------------------ | --------------------------------- | ------------------- |
-| Fintech Web Application                  | Secure cash inflow/outflow, user management, reliable data storage | PHP, MySQL, JavaScript, REST APIs | Add repo link       |
-| Multi-Tenant SaaS Platform (In progress) | Tenant isolation + scalable backend architecture                   | PHP, MySQL                        | Add repo link       |
-| Frontend Mini Projects (20+)             | JS fundamentals, UI behavior, clean structure                      | HTML, CSS, JavaScript             | Add collection link |
+| Fintech Web Application                  | Secure cash inflow/outflow, user management, reliable data storage | PHP, MySQL, JavaScript, REST APIs|
+| Multi-Tenant SaaS Platform (In progress) | Tenant isolation + scalable backend architecture                   | PHP, MySQL                        | Frontend Mini Projects (20+)             | JS fundamentals, UI behavior, clean structure                      | HTML, CSS, JavaScript             |
 
 ---
 
